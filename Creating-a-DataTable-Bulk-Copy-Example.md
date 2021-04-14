@@ -26,6 +26,7 @@ private static async Task SqlCopyWithoutHelperAsync(SqlConnection sqlConnection,
 
       if (classToDataTableService.Count % myBulkCopy.BatchSize == 0)
       {
+         // WRITE to SERVER!
          await myBulkCopy.WriteToServerAsync(classToDataTableService.Table);
          classToDataTableService.Clear();
       }
