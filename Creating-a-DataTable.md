@@ -11,7 +11,7 @@ To create a DataTable from a List of T, there are 7 basic steps
 - [Simple Example 1](./Examples/Simple1.md) - In this simple example to show basic usage
 
 ## Advanced Topics
-- [Type Converters](./TypeConverters/TypeConverters-Main.md) - Convert C# types into new types to stuff into the DataTable.  
+- [Type Converters](Creating-a-DataTable---Type-Converters) - Convert C# types into new types to stuff into the DataTable.  
 
 
 ## Helpful links
