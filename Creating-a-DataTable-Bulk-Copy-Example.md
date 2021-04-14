@@ -15,6 +15,7 @@ private static async Task SqlCopyWithoutHelperAsync(SqlConnection sqlConnection,
       BulkCopyTimeout = bulkCopyTimeoutInSeconds
    };
 
+   // Column mappings for SQLBulkCopy
    foreach (DataColumn column in classToDataTableService.Table.Columns)
    {
       myBulkCopy.ColumnMappings.Add(column.ColumnName, column.ColumnName);
