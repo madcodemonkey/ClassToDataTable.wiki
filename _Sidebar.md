@@ -1,4 +1,5 @@
 1. [[Home]]
+1. [ClassToDataTable](ClassToDataTable)
 1. [Reading examples](Reading)
    * [Simple 1](Reading-Simple-Example-1)
    * [Simple 2](Reading-Simple-Example-2)
