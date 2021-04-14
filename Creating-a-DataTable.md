@@ -9,7 +9,7 @@ To create a DataTable from a List of T, there are 7 basic steps
 
 ## Examples
 - [Simple Example 1](Creating-a-DataTable-Simple-Example-1) - In this simple example to show basic usage
-- [SQL Bulk Copy Example](Creating-a-DataTable-Bulk-Copy-Example) - Shows how the ClassToDataTable can be used with SQLBulkCopy
+- [SQL Bulk Copy Example](Creating-a-DataTable-Bulk-Copy-Example) - Shows how the ClassToDataTable can be used with Microsoft's SQLBulkCopy
 
 ## Advanced Topics
 - [Type Converters](Creating-a-DataTable---Type-Converters) - Convert C# types into new types to stuff into the DataTable.  
