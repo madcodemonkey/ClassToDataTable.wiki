@@ -1,4 +1,4 @@
-
+To see all the surrounding code, see the [Bulk Copy Example](https://github.com/madcodemonkey/ClassToDataTable/blob/master/src/ClassToDataTable.SqlBulkCopyExample/Program.cs) in the example code.
 
 
 ```csharp
