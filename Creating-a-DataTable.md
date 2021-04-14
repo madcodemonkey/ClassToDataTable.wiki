@@ -1,5 +1,3 @@
-# Creating a DataTable
-
 To create a DataTable from a List of T, there are 7 basic steps
 1. Add the ClassToDataTable NuGet package to your project
 2. Create a class
