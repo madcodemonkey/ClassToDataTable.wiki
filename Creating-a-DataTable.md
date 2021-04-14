@@ -8,7 +8,7 @@ To create a DataTable from a List of T, there are 7 basic steps
 7. Use the Table property on the ClassToDataTableService class to gain access to your DataTable 
 
 ## Examples
-- [Simple Example 1](./Examples/Simple1.md) - In this simple example to show basic usage
+- [Simple Example 1](Creating-a-DataTable-Simple-Example-1) - In this simple example to show basic usage
 
 ## Advanced Topics
 - [Type Converters](Creating-a-DataTable---Type-Converters) - Convert C# types into new types to stuff into the DataTable.  
